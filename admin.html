@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Pass Admin Panel</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header>
+    <h2>🚌 Admin Dashboard</h2>
+    <nav>
+        <a href="/">User Website</a>
+        <button onclick="logout()" class="danger">Logout</button>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="card" id="adminLogin">
+        <h2>Admin Login</h2>
+        <input type="email" id="adminEmail"
+               placeholder="Admin Email">
+        <input type="password" id="adminPassword"
+               placeholder="Password">
+
+        <button onclick="adminLogin()">Login</button>
+        <p id="adminMessage"></p>
+    </div>
+
+    <div class="card hidden" id="adminDashboard">
+        <h2>All Bus Pass Applications</h2>
+
+        <div class="stats">
+            <div class="stat">
+                <h3 id="total">0</h3>
+                <p>Total Applications</p>
+            </div>
+            <div class="stat">
+                <h3 id="pending">0</h3>
+                <p>Pending</p>
+            </div>
+            <div class="stat">
+                <h3 id="approved">0</h3>
+                <p>Approved</p>
+            </div>
+        </div>
+
+        <div id="adminApplications"></div>
+    </div>
+
+</div>
+
+<footer>
+    <p>Bus Pass Administration Panel</p>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>

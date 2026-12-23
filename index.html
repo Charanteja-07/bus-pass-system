@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Bus Pass Booking</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header>
+    <h2>🚌 Bus Pass System</h2>
+    <nav>
+        <a href="/">Home</a>
+        <a href="#booking">Book Pass</a>
+        <a href="#dashboard">My Passes</a>
+        <a href="/admin">Admin</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Online Bus Pass Booking</h1>
+    <p>Book your bus pass easily from anywhere.</p>
+    <a href="#booking" class="btn">Apply Now</a>
+</section>
+
+<div class="container">
+
+    <div class="card" id="auth">
+        <h2>Login / Register</h2>
+
+        <div id="registerFields">
+            <input type="text" id="name" placeholder="Full Name">
+        </div>
+
+        <input type="email" id="email" placeholder="Email Address">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+        <button onclick="register()" class="secondary">
+            Register
+        </button>
+
+        <p id="authMessage"></p>
+    </div>
+
+    <div class="card hidden" id="booking">
+        <h2>Apply For Bus Pass</h2>
+
+        <input type="text" id="source"
+               placeholder="Source Location">
+
+        <input type="text" id="destination"
+               placeholder="Destination Location">
+
+        <label>Choose Pass Duration</label>
+        <select id="passType">
+            <option value="Monthly">Monthly</option>
+            <option value="Quarterly">Quarterly</option>
+            <option value="Yearly">Yearly</option>
+        </select>
+
+        <button onclick="bookPass()">Submit Application</button>
+        <p id="bookingMessage"></p>
+    </div>
+
+    <div class="card hidden" id="dashboard">
+        <div class="dashboard-heading">
+            <h2>My Applications</h2>
+            <button onclick="logout()" class="danger">
+                Logout
+            </button>
+        </div>
+
+        <h3 id="welcome"></h3>
+
+        <div id="applications">
+            Your applications will appear here.
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Online Bus Pass Booking System</p>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
